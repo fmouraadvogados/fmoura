@@ -12,7 +12,7 @@ class SiteContato extends HTMLElement {
               <!-- WhatsApp: oculto até o novo número ser definido. Para exibir, trocar o número no link e remover o atributo hidden. -->
               <a href="https://wa.me/551130456948" target="_blank" rel="noopener noreferrer" hidden><img loading="lazy" decoding="async" src="image/ico-cont2.png" alt="WhatsApp"></a>
               <a href="mailto:contato@fmouraadvogados.com"><img loading="lazy" decoding="async" src="image/ico-cont3.png" alt="E-mail"></a>
-              <a href="mailto:ouvidoria@fmouraadvogados.com"><img loading="lazy" decoding="async" src="image/ico-cont4.png" alt="Ouvidoria"></a>
+              <a href="mailto:ouvidoria@fmouraadvogados.com"><img loading="lazy" decoding="async" src="image/ico-ouvidoria.svg" width="109" height="115" alt="Ouvidoria"></a>
             </div>
             <div class="contato-dados">
               <div>SP<br>Av. Moema, 170, cj. 134<br>Moema, SP<br>CEP 04077-020<br>+55 11 3045 6948</div>
