@@ -33,3 +33,12 @@ Navegação com rolagem suave, cabeçalho com alteração de aparência durante 
 Baixe ou clone o repositório e abra o arquivo `index.html` em um navegador. Não há instalação de pacotes nem etapa de compilação. Só o mapa precisa de conexão com a internet.
 
 O projeto é estático, sem backend ou banco de dados. Para hospedá-lo, mantenha o `index.html` na raiz da pasta publicada e preserve os caminhos dos demais arquivos.
+
+## Licenças e créditos
+
+| Recurso | Uso no site | Licença |
+| --- | --- | --- |
+| Roboto (Google Fonts) | Fonte do site, hospedada em `fonts/`. | [SIL Open Font License 1.1](https://openfontlicense.org) |
+| GSAP 3.12.5 | Animações da interface, hospedado em `vendor/`. | [GSAP Standard License](https://gsap.com/standard-license) |
+| Imagem da seção Quem Somos | Photo by Caio Arbulu on Unsplash. | [Unsplash License](https://unsplash.com/license), uso livre de royalties. |
+| Imagem da seção Atuação | Imagem gerada por inteligência artificial. | — |
